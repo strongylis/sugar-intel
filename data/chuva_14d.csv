@@ -1,197 +1,197 @@
 data_coleta,cidade,ordem,data_prev,precip_mm,lat,lon,fonte_url
-2026-12-03,Araçatuba,1,2026-12-03,10.4,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,2,2026-12-04,0.8,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,3,2026-12-05,19.4,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,4,2026-12-06,17.9,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,5,2026-12-07,8.1,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,6,2026-12-08,13.6,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,7,2026-12-09,9.9,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,8,2026-12-10,23.6,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,9,2026-12-11,22.0,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,10,2026-12-12,16.2,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,11,2026-12-13,31.6,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,12,2026-12-14,35.2,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,13,2026-12-15,17.0,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Araçatuba,14,2026-12-16,14.6,-21.2089,-50.4329,https://open-meteo.com/
-2026-12-03,Presidente Prudente,1,2026-12-03,0.5,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,2,2026-12-04,0.3,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,3,2026-12-05,13.6,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,4,2026-12-06,30.9,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,5,2026-12-07,7.0,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,6,2026-12-08,3.3,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,7,2026-12-09,29.3,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,8,2026-12-10,23.8,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,9,2026-12-11,8.4,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,10,2026-12-12,16.6,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,11,2026-12-13,55.2,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,12,2026-12-14,29.4,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,13,2026-12-15,30.6,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,Presidente Prudente,14,2026-12-16,23.6,-22.1256,-51.3889,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,1,2026-12-03,1.5,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,2,2026-12-04,13.6,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,3,2026-12-05,28.6,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,4,2026-12-06,22.8,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,5,2026-12-07,15.7,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,6,2026-12-08,9.0,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,7,2026-12-09,6.5,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,8,2026-12-10,22.2,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,9,2026-12-11,18.4,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,10,2026-12-12,18.8,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,11,2026-12-13,26.8,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,12,2026-12-14,23.6,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,13,2026-12-15,20.0,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,São José do Rio Preto,14,2026-12-16,19.4,-20.8197,-49.3794,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,1,2026-12-03,1.6,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,2,2026-12-04,5.2,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,3,2026-12-05,24.0,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,4,2026-12-06,40.2,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,5,2026-12-07,22.7,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,6,2026-12-08,5.1,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,7,2026-12-09,7.6,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,8,2026-12-10,15.0,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,9,2026-12-11,21.2,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,10,2026-12-12,16.2,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,11,2026-12-13,18.4,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,12,2026-12-14,30.2,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,13,2026-12-15,7.8,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Ribeirão Preto,14,2026-12-16,17.0,-21.1775,-47.8103,https://open-meteo.com/
-2026-12-03,Bauru,1,2026-12-03,0.2,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,2,2026-12-04,0.0,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,3,2026-12-05,37.4,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,4,2026-12-06,32.1,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,5,2026-12-07,10.3,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,6,2026-12-08,5.7,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,7,2026-12-09,17.0,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,8,2026-12-10,30.6,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,9,2026-12-11,9.4,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,10,2026-12-12,13.2,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,11,2026-12-13,27.6,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,12,2026-12-14,44.6,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,13,2026-12-15,20.4,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Bauru,14,2026-12-16,5.8,-22.3147,-49.0606,https://open-meteo.com/
-2026-12-03,Assis,1,2026-12-03,1.1,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,2,2026-12-04,0.1,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,3,2026-12-05,26.7,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,4,2026-12-06,35.5,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,5,2026-12-07,7.0,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,6,2026-12-08,7.0,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,7,2026-12-09,20.6,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,8,2026-12-10,32.2,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,9,2026-12-11,15.0,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,10,2026-12-12,19.0,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,11,2026-12-13,40.2,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,12,2026-12-14,22.2,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,13,2026-12-15,41.2,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Assis,14,2026-12-16,44.4,-22.6619,-50.4119,https://open-meteo.com/
-2026-12-03,Piracicaba,1,2026-12-03,10.4,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,2,2026-12-04,0.0,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,3,2026-12-05,35.9,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,4,2026-12-06,62.3,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,5,2026-12-07,22.8,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,6,2026-12-08,11.2,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,7,2026-12-09,36.0,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,8,2026-12-10,26.0,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,9,2026-12-11,13.4,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,10,2026-12-12,15.4,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,11,2026-12-13,27.8,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,12,2026-12-14,30.4,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,13,2026-12-15,16.6,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Piracicaba,14,2026-12-16,22.8,-22.7253,-47.6492,https://open-meteo.com/
-2026-12-03,Santos,1,2026-12-03,25.2,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,2,2026-12-04,1.3,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,3,2026-12-05,8.0,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,4,2026-12-06,61.0,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,5,2026-12-07,6.5,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,6,2026-12-08,0.9,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,7,2026-12-09,2.4,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,8,2026-12-10,13.0,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,9,2026-12-11,8.4,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,10,2026-12-12,28.0,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,11,2026-12-13,41.6,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,12,2026-12-14,16.4,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,13,2026-12-15,11.8,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Santos,14,2026-12-16,9.0,-23.9608,-46.3336,https://open-meteo.com/
-2026-12-03,Paranaguá,1,2026-12-03,8.5,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,2,2026-12-04,4.9,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,3,2026-12-05,2.7,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,4,2026-12-06,3.6,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,5,2026-12-07,3.5,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,6,2026-12-08,0.8,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,7,2026-12-09,0.9,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,8,2026-12-10,0.4,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,9,2026-12-11,4.8,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,10,2026-12-12,17.4,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,11,2026-12-13,6.2,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,12,2026-12-14,9.2,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,13,2026-12-15,19.6,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Paranaguá,14,2026-12-16,21.2,-25.5161,-48.5222,https://open-meteo.com/
-2026-12-03,Belo Horizonte,1,2026-12-03,3.7,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,2,2026-12-04,2.4,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,3,2026-12-05,1.6,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,4,2026-12-06,4.2,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,5,2026-12-07,1.9,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,6,2026-12-08,15.0,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,7,2026-12-09,19.5,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,8,2026-12-10,25.0,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,9,2026-12-11,14.8,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,10,2026-12-12,14.6,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,11,2026-12-13,22.0,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,12,2026-12-14,8.4,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,13,2026-12-15,14.6,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Belo Horizonte,14,2026-12-16,13.4,-19.9167,-43.9345,https://open-meteo.com/
-2026-12-03,Betim,1,2026-12-03,6.9,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,2,2026-12-04,2.0,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,3,2026-12-05,3.4,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,4,2026-12-06,4.0,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,5,2026-12-07,2.6,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,6,2026-12-08,12.3,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,7,2026-12-09,10.5,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,8,2026-12-10,21.6,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,9,2026-12-11,10.8,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,10,2026-12-12,13.4,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,11,2026-12-13,22.2,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,12,2026-12-14,16.2,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,13,2026-12-15,8.4,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Betim,14,2026-12-16,8.8,-19.9678,-44.1986,https://open-meteo.com/
-2026-12-03,Uberlândia,1,2026-12-03,9.1,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,2,2026-12-04,4.7,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,3,2026-12-05,14.0,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,4,2026-12-06,26.8,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,5,2026-12-07,15.5,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,6,2026-12-08,10.5,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,7,2026-12-09,5.9,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,8,2026-12-10,10.8,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,9,2026-12-11,11.4,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,10,2026-12-12,12.6,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,11,2026-12-13,6.2,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,12,2026-12-14,6.8,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,13,2026-12-15,9.0,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Uberlândia,14,2026-12-16,2.4,-18.9186,-48.2772,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,1,2026-12-03,10.1,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,2,2026-12-04,0.3,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,3,2026-12-05,5.4,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,4,2026-12-06,21.5,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,5,2026-12-07,10.1,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,6,2026-12-08,6.3,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,7,2026-12-09,0.6,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,8,2026-12-10,7.2,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,9,2026-12-11,6.6,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,10,2026-12-12,16.0,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,11,2026-12-13,40.4,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,12,2026-12-14,32.0,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,13,2026-12-15,9.2,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Rio de Janeiro,14,2026-12-16,3.4,-22.9068,-43.1729,https://open-meteo.com/
-2026-12-03,Goiânia,1,2026-12-03,1.5,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,2,2026-12-04,6.7,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,3,2026-12-05,10.8,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,4,2026-12-06,11.7,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,5,2026-12-07,4.6,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,6,2026-12-08,3.4,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,7,2026-12-09,5.8,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,8,2026-12-10,7.0,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,9,2026-12-11,9.8,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,10,2026-12-12,6.6,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,11,2026-12-13,14.2,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,12,2026-12-14,13.2,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,13,2026-12-15,6.8,-16.6869,-49.2648,https://open-meteo.com/
-2026-12-03,Goiânia,14,2026-12-16,9.4,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Araçatuba,1,2026-12-04,1.7,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,2,2026-12-05,43.3,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,3,2026-12-06,19.3,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,4,2026-12-07,19.9,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,5,2026-12-08,6.8,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,6,2026-12-09,6.3,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,7,2026-12-10,13.1,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,8,2026-12-11,8.8,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,9,2026-12-12,5.4,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,10,2026-12-13,4.6,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,11,2026-12-14,9.8,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,12,2026-12-15,30.8,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,13,2026-12-16,31.2,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Araçatuba,14,2026-12-17,1.6,-21.2089,-50.4329,https://open-meteo.com/
+2026-12-04,Presidente Prudente,1,2026-12-04,0.2,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,2,2026-12-05,27.7,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,3,2026-12-06,23.9,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,4,2026-12-07,13.6,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,5,2026-12-08,3.5,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,6,2026-12-09,7.2,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,7,2026-12-10,20.8,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,8,2026-12-11,17.0,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,9,2026-12-12,13.2,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,10,2026-12-13,2.4,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,11,2026-12-14,8.4,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,12,2026-12-15,31.0,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,13,2026-12-16,15.8,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,Presidente Prudente,14,2026-12-17,0.0,-22.1256,-51.3889,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,1,2026-12-04,3.3,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,2,2026-12-05,35.3,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,3,2026-12-06,23.3,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,4,2026-12-07,13.5,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,5,2026-12-08,10.9,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,6,2026-12-09,6.0,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,7,2026-12-10,4.2,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,8,2026-12-11,10.8,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,9,2026-12-12,13.4,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,10,2026-12-13,4.8,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,11,2026-12-14,5.2,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,12,2026-12-15,17.8,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,13,2026-12-16,29.6,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,São José do Rio Preto,14,2026-12-17,2.4,-20.8197,-49.3794,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,1,2026-12-04,2.7,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,2,2026-12-05,16.8,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,3,2026-12-06,47.3,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,4,2026-12-07,26.9,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,5,2026-12-08,8.3,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,6,2026-12-09,10.1,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,7,2026-12-10,12.4,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,8,2026-12-11,7.2,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,9,2026-12-12,9.2,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,10,2026-12-13,10.0,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,11,2026-12-14,14.0,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,12,2026-12-15,12.4,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,13,2026-12-16,22.2,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Ribeirão Preto,14,2026-12-17,12.0,-21.1775,-47.8103,https://open-meteo.com/
+2026-12-04,Bauru,1,2026-12-04,0.0,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,2,2026-12-05,42.9,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,3,2026-12-06,56.4,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,4,2026-12-07,20.1,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,5,2026-12-08,6.6,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,6,2026-12-09,5.7,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,7,2026-12-10,43.4,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,8,2026-12-11,25.2,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,9,2026-12-12,8.2,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,10,2026-12-13,4.2,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,11,2026-12-14,5.0,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,12,2026-12-15,25.2,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,13,2026-12-16,22.6,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Bauru,14,2026-12-17,0.0,-22.3147,-49.0606,https://open-meteo.com/
+2026-12-04,Assis,1,2026-12-04,0.0,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,2,2026-12-05,41.7,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,3,2026-12-06,23.2,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,4,2026-12-07,10.0,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,5,2026-12-08,4.8,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,6,2026-12-09,8.5,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,7,2026-12-10,40.6,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,8,2026-12-11,8.8,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,9,2026-12-12,17.4,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,10,2026-12-13,4.8,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,11,2026-12-14,8.4,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,12,2026-12-15,36.6,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,13,2026-12-16,16.8,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Assis,14,2026-12-17,0.0,-22.6619,-50.4119,https://open-meteo.com/
+2026-12-04,Piracicaba,1,2026-12-04,0.0,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,2,2026-12-05,52.1,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,3,2026-12-06,84.3,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,4,2026-12-07,23.2,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,5,2026-12-08,8.6,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,6,2026-12-09,6.3,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,7,2026-12-10,15.1,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,8,2026-12-11,13.6,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,9,2026-12-12,18.6,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,10,2026-12-13,18.4,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,11,2026-12-14,9.0,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,12,2026-12-15,16.6,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,13,2026-12-16,11.0,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Piracicaba,14,2026-12-17,0.0,-22.7253,-47.6492,https://open-meteo.com/
+2026-12-04,Santos,1,2026-12-04,1.3,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,2,2026-12-05,5.7,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,3,2026-12-06,43.7,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,4,2026-12-07,12.2,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,5,2026-12-08,7.8,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,6,2026-12-09,2.1,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,7,2026-12-10,2.0,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,8,2026-12-11,11.8,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,9,2026-12-12,3.8,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,10,2026-12-13,1.2,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,11,2026-12-14,1.6,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,12,2026-12-15,0.6,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,13,2026-12-16,0.0,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Santos,14,2026-12-17,0.8,-23.9608,-46.3336,https://open-meteo.com/
+2026-12-04,Paranaguá,1,2026-12-04,14.1,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,2,2026-12-05,3.1,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,3,2026-12-06,6.2,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,4,2026-12-07,2.8,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,5,2026-12-08,1.9,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,6,2026-12-09,4.3,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,7,2026-12-10,1.3,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,8,2026-12-11,20.8,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,9,2026-12-12,23.6,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,10,2026-12-13,9.6,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,11,2026-12-14,1.8,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,12,2026-12-15,0.6,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,13,2026-12-16,0.0,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Paranaguá,14,2026-12-17,3.2,-25.5161,-48.5222,https://open-meteo.com/
+2026-12-04,Belo Horizonte,1,2026-12-04,6.4,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,2,2026-12-05,5.3,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,3,2026-12-06,11.1,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,4,2026-12-07,11.0,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,5,2026-12-08,11.7,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,6,2026-12-09,24.7,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,7,2026-12-10,17.9,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,8,2026-12-11,7.0,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,9,2026-12-12,9.0,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,10,2026-12-13,14.0,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,11,2026-12-14,7.4,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,12,2026-12-15,9.4,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,13,2026-12-16,6.0,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Belo Horizonte,14,2026-12-17,7.0,-19.9167,-43.9345,https://open-meteo.com/
+2026-12-04,Betim,1,2026-12-04,18.2,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,2,2026-12-05,7.4,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,3,2026-12-06,10.7,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,4,2026-12-07,7.8,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,5,2026-12-08,17.1,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,6,2026-12-09,9.5,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,7,2026-12-10,11.1,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,8,2026-12-11,12.8,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,9,2026-12-12,9.6,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,10,2026-12-13,11.6,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,11,2026-12-14,5.8,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,12,2026-12-15,7.2,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,13,2026-12-16,5.6,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Betim,14,2026-12-17,8.6,-19.9678,-44.1986,https://open-meteo.com/
+2026-12-04,Uberlândia,1,2026-12-04,14.3,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,2,2026-12-05,16.9,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,3,2026-12-06,22.7,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,4,2026-12-07,17.5,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,5,2026-12-08,2.1,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,6,2026-12-09,0.6,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,7,2026-12-10,5.4,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,8,2026-12-11,0.0,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,9,2026-12-12,2.0,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,10,2026-12-13,1.6,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,11,2026-12-14,9.0,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,12,2026-12-15,15.2,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,13,2026-12-16,10.2,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Uberlândia,14,2026-12-17,10.6,-18.9186,-48.2772,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,1,2026-12-04,0.3,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,2,2026-12-05,1.7,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,3,2026-12-06,21.4,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,4,2026-12-07,4.4,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,5,2026-12-08,1.4,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,6,2026-12-09,2.5,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,7,2026-12-10,0.0,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,8,2026-12-11,3.4,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,9,2026-12-12,2.0,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,10,2026-12-13,2.0,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,11,2026-12-14,0.4,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,12,2026-12-15,0.6,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,13,2026-12-16,0.6,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Rio de Janeiro,14,2026-12-17,12.0,-22.9068,-43.1729,https://open-meteo.com/
+2026-12-04,Goiânia,1,2026-12-04,7.1,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,2,2026-12-05,17.8,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,3,2026-12-06,2.6,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,4,2026-12-07,14.0,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,5,2026-12-08,0.9,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,6,2026-12-09,12.9,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,7,2026-12-10,1.5,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,8,2026-12-11,5.4,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,9,2026-12-12,11.4,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,10,2026-12-13,7.2,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,11,2026-12-14,4.8,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,12,2026-12-15,19.2,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,13,2026-12-16,12.6,-16.6869,-49.2648,https://open-meteo.com/
+2026-12-04,Goiânia,14,2026-12-17,7.8,-16.6869,-49.2648,https://open-meteo.com/
