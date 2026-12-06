@@ -5576,12 +5576,12 @@ data,ticker,produto,close,var_semanal_pct,unidade
 2026-12-02,SB=F,Açúcar NY #11,18.12,-1.1996,¢/lb
 2026-12-03,SB=F,Açúcar NY #11,18.15,-1.036,¢/lb
 2026-12-01,BZ=F,Petróleo Brent,94.79,3.709,US$/bbl
-2026-12-04,BZ=F,Petróleo Brent,91.44,-4.1911,US$/bbl
+2026-12-04,BZ=F,Petróleo Brent,91.63,-3.992,US$/bbl
 2026-12-01,CL=F,Petróleo WTI,86.41,5.3138,US$/bbl
-2026-12-04,CL=F,Petróleo WTI,83.07,-0.012,US$/bbl
+2026-12-04,CL=F,Petróleo WTI,83.15,0.0843,US$/bbl
 2026-12-02,ZC=F,Milho CBOT,449.0,2.1035,¢/bu
 2026-12-03,ZC=F,Milho CBOT,450.0,2.3309,¢/bu
-2026-12-04,SB=F,Açúcar NY #11,18.04,-3.8892,¢/lb
+2026-12-04,SB=F,Açúcar NY #11,18.08,-3.6761,¢/lb
 2026-12-03,BZ=F,Petróleo Brent,92.94,-1.7651,US$/bbl
 2026-12-03,CL=F,Petróleo WTI,84.36,0.8126,US$/bbl
-2026-12-04,ZC=F,Milho CBOT,460.0,2.9659,¢/bu
+2026-12-04,ZC=F,Milho CBOT,444.5,-0.5036,¢/bu
